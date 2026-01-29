@@ -1,0 +1,10 @@
+export default function LifeAtDmac() {
+  return (
+    <section className="px-6 py-16 sm:px-10 lg:px-20 bg-dark min-h-[60vh] text-white">
+      <h1 className="text-3xl font-semibold">Life at DMAC</h1>
+      <p className="mt-3 text-base">
+        A snapshot of our culture, people, and everyday moments.
+      </p>
+    </section>
+  )
+}
